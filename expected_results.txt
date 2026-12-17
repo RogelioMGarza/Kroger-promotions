@@ -1,0 +1,162 @@
+ sales_rows |  units   |   dollars   | products_with_sales | stores | weeks 
+------------+----------+-------------+---------------------+--------+-------
+     524950 | 10293354 | 27927722.58 |                  55 |     77 |   156
+(1 row)
+
+   category   | products |  units  |   dollars   
+--------------+----------+---------+-------------
+ Boxed cereal |       15 | 5827382 | 15008351.27
+ Frozen pizza |       12 | 1343294 |  6459557.59
+ Pretzels     |       15 | 2601459 |  4731982.53
+ Mouthwash    |       13 |  521219 |  1727831.19
+(4 rows)
+
+   promotion_format    | weeks  | pct_of_weeks | avg_units_per_week 
+-----------------------+--------+--------------+--------------------
+ No recorded promotion | 375564 |         71.5 |               15.1
+ Price reduction only  |  70734 |         13.5 |               17.8
+ Display only          |  34401 |          6.6 |               34.0
+ Display + circular    |  23414 |          4.5 |               62.6
+ Circular only         |  20837 |          4.0 |               34.3
+(5 rows)
+
+   promotion_format   | simple_pct | matched_pct | matched_weeks 
+----------------------+------------+-------------+---------------
+ Price reduction only |       17.6 |        30.3 |         68756
+ Display only         |      124.8 |        73.8 |         28256
+ Circular only        |      126.8 |       174.7 |         20106
+ Display + circular   |      313.6 |       321.3 |         22600
+(4 rows)
+
+   category   |   promotion_format   | matched_weeks | product_store_pairs | units_lift_pct | dollars_lift_pct 
+--------------+----------------------+---------------+---------------------+----------------+------------------
+ Boxed cereal | Price reduction only |         18367 |                1134 |           31.6 |              7.5
+ Boxed cereal | Display only         |          5213 |                1011 |          152.7 |             96.9
+ Boxed cereal | Circular only        |          6639 |                1139 |          191.1 |            121.5
+ Boxed cereal | Display + circular   |          9508 |                1063 |          352.4 |            226.1
+ Frozen pizza | Price reduction only |          9433 |                 829 |           61.2 |             38.2
+ Frozen pizza | Display only         |          5315 |                 753 |          159.2 |            108.6
+ Frozen pizza | Circular only        |          7662 |                 736 |          173.3 |            116.2
+ Frozen pizza | Display + circular   |          9983 |                 712 |          283.1 |            189.4
+ Mouthwash    | Price reduction only |         20726 |                 944 |           53.6 |             16.4
+ Mouthwash    | Display only         |          7130 |                 587 |           68.8 |             31.3
+ Mouthwash    | Circular only        |          4175 |                 599 |          170.5 |             84.7
+ Mouthwash    | Display + circular   |          1704 |                 504 |          253.3 |            128.8
+ Pretzels     | Price reduction only |         20230 |                 848 |           14.5 |             -0.3
+ Pretzels     | Display only         |         10598 |                 660 |           30.3 |             26.4
+ Pretzels     | Circular only        |          1630 |                 441 |           71.2 |             44.4
+ Pretzels     | Display + circular   |          1405 |                 417 |          160.4 |            113.7
+(16 rows)
+
+   promotion_format   | matched_weeks | units_lift_pct | dollars_lift_pct 
+----------------------+---------------+----------------+------------------
+ Price reduction only |         68756 |           30.3 |             11.1
+ Display only         |         28256 |           73.8 |             62.2
+ Circular only        |         20106 |          174.7 |            113.6
+ Display + circular   |         22600 |          321.3 |            205.8
+(4 rows)
+
+   category   |   promotion_format   |    discount_band     |       band_order       | matched_weeks | product_store_pairs | units_lift_pct | dollars_lift_pct | coverage 
+--------------+----------------------+----------------------+------------------------+---------------+---------------------+----------------+------------------+----------
+ Boxed cereal | Circular only        | No observed discount | 0.00000000000000000000 |           200 |                 173 |           45.1 |             47.3 | OK
+ Boxed cereal | Circular only        | >0% to <10%          | 0.00303951367781155015 |           871 |                 486 |           60.9 |             55.9 | OK
+ Boxed cereal | Circular only        | 10% to <20%          | 0.10000000000000000000 |          1919 |                 795 |           98.4 |             74.9 | OK
+ Boxed cereal | Circular only        | 20% or more          | 0.20000000000000000000 |          3387 |                 903 |          326.3 |            178.7 | OK
+ Boxed cereal | Display + circular   | No observed discount | 0.00000000000000000000 |           116 |                 107 |          262.6 |            267.0 | OK
+ Boxed cereal | Display + circular   | >0% to <10%          | 0.00333333333333333333 |           656 |                 387 |          251.7 |            237.8 | OK
+ Boxed cereal | Display + circular   | 10% to <20%          | 0.10000000000000000000 |          2055 |                 784 |          209.8 |            165.9 | OK
+ Boxed cereal | Display + circular   | 20% or more          | 0.20000000000000000000 |          6634 |                 900 |          424.4 |            245.9 | OK
+ Boxed cereal | Display only         | No observed discount | 0.00000000000000000000 |           598 |                 290 |           33.2 |             33.2 | OK
+ Boxed cereal | Display only         | >0% to <10%          | 0.00217864923747276688 |           594 |                 371 |           57.6 |             52.1 | OK
+ Boxed cereal | Display only         | 10% to <20%          | 0.10000000000000000000 |          1200 |                 496 |          100.5 |             74.8 | OK
+ Boxed cereal | Display only         | 20% or more          | 0.20000000000000000000 |          2447 |                 808 |          271.4 |            147.6 | OK
+ Boxed cereal | Price reduction only | >0% to <10%          | 0.09659090909090909091 |           100 |                  89 |           19.0 |              5.3 | OK
+ Boxed cereal | Price reduction only | 10% to <20%          | 0.10000000000000000000 |         12156 |                1049 |           22.0 |              6.3 | OK
+ Boxed cereal | Price reduction only | 20% or more          | 0.20000000000000000000 |          6111 |                 896 |           53.5 |             10.0 | OK
+ Frozen pizza | Circular only        | No observed discount | 0.00000000000000000000 |           210 |                 108 |           26.3 |             27.2 | OK
+ Frozen pizza | Circular only        | >0% to <10%          | 0.00299401197604790419 |          1016 |                 391 |           57.9 |             51.2 | OK
+ Frozen pizza | Circular only        | 10% to <20%          | 0.10000000000000000000 |          1319 |                 456 |           90.9 |             59.0 | OK
+ Frozen pizza | Circular only        | 20% or more          | 0.20026702269692923899 |          4923 |                 590 |          275.0 |            162.5 | OK
+ Frozen pizza | Display + circular   | No observed discount | 0.00000000000000000000 |           141 |                  77 |           79.2 |             77.0 | OK
+ Frozen pizza | Display + circular   | >0% to <10%          | 0.00301204819277108434 |          1097 |                 318 |          112.8 |             97.1 | OK
+ Frozen pizza | Display + circular   | 10% to <20%          | 0.10000000000000000000 |          1094 |                 397 |          158.0 |            118.4 | OK
+ Frozen pizza | Display + circular   | 20% or more          | 0.20026702269692923899 |          7521 |                 589 |          364.4 |            224.6 | OK
+ Frozen pizza | Display only         | No observed discount | 0.00000000000000000000 |           951 |                 328 |           26.2 |             21.5 | OK
+ Frozen pizza | Display only         | >0% to <10%          | 0.00157977883096366509 |           641 |                 278 |           81.3 |             64.5 | OK
+ Frozen pizza | Display only         | 10% to <20%          | 0.10000000000000000000 |           674 |                 267 |          158.7 |            120.9 | OK
+ Frozen pizza | Display only         | 20% or more          | 0.20000000000000000000 |          2391 |                 612 |          287.9 |            174.4 | OK
+ Frozen pizza | Price reduction only | >0% to <10%          | 0.09836065573770491803 |            10 |                   9 |           -5.7 |            -13.1 | Sparse
+ Frozen pizza | Price reduction only | 10% to <20%          | 0.10000000000000000000 |          4824 |                 788 |           26.7 |             17.1 | OK
+ Frozen pizza | Price reduction only | 20% or more          | 0.20000000000000000000 |          4599 |                 726 |          102.2 |             58.9 | OK
+ Mouthwash    | Circular only        | No observed discount | 0.00000000000000000000 |            98 |                  61 |           15.5 |             15.2 | OK
+ Mouthwash    | Circular only        | >0% to <10%          | 0.00641025641025641026 |           160 |                 103 |           68.1 |             63.8 | OK
+ Mouthwash    | Circular only        | 10% to <20%          | 0.10019267822736030829 |           782 |                 298 |           86.4 |             57.4 | OK
+ Mouthwash    | Circular only        | 20% or more          | 0.20035778175313059034 |          3111 |                 563 |          205.6 |             99.2 | OK
+ Mouthwash    | Display + circular   | No observed discount | 0.00000000000000000000 |            26 |                  22 |           67.4 |             69.3 | OK
+ Mouthwash    | Display + circular   | >0% to <10%          | 0.01183431952662721893 |            89 |                  57 |          109.8 |             91.2 | OK
+ Mouthwash    | Display + circular   | 10% to <20%          | 0.10090090090090090090 |           390 |                 196 |          140.0 |             97.5 | OK
+ Mouthwash    | Display + circular   | 20% or more          | 0.20040080160320641283 |          1188 |                 431 |          309.9 |            151.7 | OK
+ Mouthwash    | Display only         | No observed discount | 0.00000000000000000000 |          1826 |                 397 |           14.3 |             13.7 | OK
+ Mouthwash    | Display only         | >0% to <10%          | 0.00200000000000000000 |           767 |                 223 |           22.1 |             17.0 | OK
+ Mouthwash    | Display only         | 10% to <20%          | 0.10018214936247723133 |          1510 |                 308 |           55.5 |             29.2 | OK
+ Mouthwash    | Display only         | 20% or more          | 0.20000000000000000000 |          2557 |                 479 |          141.5 |             62.9 | OK
+ Mouthwash    | Price reduction only | 10% to <20%          | 0.10000000000000000000 |          8255 |                 889 |           30.9 |             13.5 | OK
+ Mouthwash    | Price reduction only | 20% or more          | 0.20033388981636060100 |         12471 |                 816 |           66.6 |             19.0 | OK
+ Pretzels     | Circular only        | No observed discount |     0.0000000000000000 |            70 |                  48 |           42.9 |             38.0 | OK
+ Pretzels     | Circular only        | >0% to <10%          | 0.01000000000000000000 |            97 |                  69 |           53.6 |             41.8 | OK
+ Pretzels     | Circular only        | 10% to <20%          | 0.10431654676258992806 |           658 |                 291 |           62.5 |             39.9 | OK
+ Pretzels     | Circular only        | 20% or more          | 0.20000000000000000000 |           736 |                 261 |          100.3 |             50.4 | OK
+ Pretzels     | Display + circular   | No observed discount | 0.00000000000000000000 |            20 |                  17 |          124.4 |             99.4 | OK
+ Pretzels     | Display + circular   | >0% to <10%          | 0.00400000000000000000 |            28 |                  25 |           94.6 |             73.3 | OK
+ Pretzels     | Display + circular   | 10% to <20%          | 0.10071942446043165468 |           580 |                 224 |          140.4 |            105.3 | OK
+ Pretzels     | Display + circular   | 20% or more          | 0.20000000000000000000 |           756 |                 217 |          198.8 |            124.6 | OK
+ Pretzels     | Display only         | No observed discount | 0.00000000000000000000 |          2969 |                 483 |           15.4 |             15.7 | OK
+ Pretzels     | Display only         | >0% to <10%          | 0.00334448160535117057 |          1667 |                 339 |           18.8 |             17.7 | OK
+ Pretzels     | Display only         | 10% to <20%          | 0.10030395136778115502 |          3020 |                 501 |           72.1 |             50.4 | OK
+ Pretzels     | Display only         | 20% or more          | 0.20000000000000000000 |           857 |                 367 |          115.3 |             66.1 | OK
+ Pretzels     | Price reduction only | >0% to <10%          | 0.09589041095890410959 |           104 |                  59 |            0.5 |            -10.6 | OK
+ Pretzels     | Price reduction only | 10% to <20%          | 0.10000000000000000000 |         12042 |                 824 |           15.9 |              4.2 | OK
+ Pretzels     | Price reduction only | 20% or more          | 0.20000000000000000000 |          8084 |                 705 |           12.1 |             -8.4 | OK
+(59 rows)
+
+   category   |   promotion_format   | matched_weeks | more_baskets_pct | more_units_per_basket_pct 
+--------------+----------------------+---------------+------------------+---------------------------
+              | Circular only        |         20106 |            148.0 |                      10.8
+              | Display + circular   |         22600 |            278.1 |                      11.4
+              | Display only         |         28256 |             70.5 |                       1.9
+              | Price reduction only |         68756 |             26.4 |                       3.1
+ Boxed cereal | Circular only        |          6639 |            155.3 |                      14.0
+ Boxed cereal | Display + circular   |          9508 |            293.9 |                      14.9
+ Boxed cereal | Display only         |          5213 |            135.3 |                       7.4
+ Boxed cereal | Price reduction only |         18367 |             25.8 |                       4.6
+ Frozen pizza | Circular only        |          7662 |            164.7 |                       3.2
+ Frozen pizza | Display + circular   |          9983 |            269.4 |                       3.7
+ Frozen pizza | Display only         |          5315 |            155.9 |                       1.3
+ Frozen pizza | Price reduction only |          9433 |             60.8 |                       0.3
+ Mouthwash    | Circular only        |          4175 |            130.5 |                      17.3
+ Mouthwash    | Display + circular   |          1704 |            203.4 |                      16.5
+ Mouthwash    | Display only         |          7130 |             59.2 |                       6.0
+ Mouthwash    | Price reduction only |         20726 |             41.6 |                       8.5
+ Pretzels     | Circular only        |          1630 |             69.2 |                       1.2
+ Pretzels     | Display + circular   |          1405 |            163.9 |                      -1.3
+ Pretzels     | Display only         |         10598 |             31.7 |                      -1.1
+ Pretzels     | Price reduction only |         20230 |             13.6 |                       0.7
+(20 rows)
+
+ issue_id | quality_dimension |   entity    | entity_key |                               issue                                | rows_affected |                                   handling                                    |                       owner                        |  status  
+----------+-------------------+-------------+------------+--------------------------------------------------------------------+---------------+-------------------------------------------------------------------------------+----------------------------------------------------+----------
+        1 | Uniqueness        | store       | 4503       | Two lookup rows for one store: MAINSTREAM and UPSCALE              |          6906 | One store row, tier left blank with status CONFLICT; sales kept in all totals | Data Steward; Data Owner approves the correct tier | OPEN
+        2 | Uniqueness        | store       | 17627      | Two lookup rows for one store: MAINSTREAM and UPSCALE              |          6787 | One store row, tier left blank with status CONFLICT; sales kept in all totals | Data Steward; Data Owner approves the correct tier | OPEN
+        3 | Completeness      | weekly_sale |            | Missing shelf price and/or base price                              |           208 | Rows kept; shown as their own band and excluded only from discount bands (Q2) | Data Steward                                       | ACCEPTED
+        4 | Validity          | weekly_sale |            | Shelf price above base price                                       |          6047 | Rows kept; reported as the separate band "Above base price"                   | Data Steward                                       | ACCEPTED
+        5 | Accuracy          | weekly_sale |            | Zero units sold in a recorded week (possible stock-out)            |             5 | Rows kept; screened out in the 07_sensitivity.sql check                       | Data Analyst                                       | ACCEPTED
+        6 | Accuracy          | weekly_sale |            | More than ten units per basket                                     |            11 | Rows kept; screened out in the 07_sensitivity.sql check                       | Data Analyst                                       | ACCEPTED
+        7 | Completeness      | product     |            | Products in the lookup with no sales                               |             3 | Kept in the product table; no effect on the analysis                          | Data Steward                                       | ACCEPTED
+        8 | Completeness      | weekly_sale |            | Gap: no promotion cost, product margin or stock-availability field |               | Profit and ROI cannot be computed; request cost and stock data before a pilot | Data Owner                                         | OPEN
+(8 rows)
+
+ promoted_weeks | promoted_units | baseline_units | units_lift_pct | promoted_dollars | baseline_dollars | extra_dollars 
+----------------+----------------+----------------+----------------+------------------+------------------+---------------
+              2 |             37 |         26.889 |           37.6 |            51.43 |            39.29 |         12.14
+(1 row)
+
