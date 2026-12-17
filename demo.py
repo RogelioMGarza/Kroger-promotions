@@ -24,6 +24,7 @@ def statement(part: str) -> str:
     text = SQL_FILE.read_text(encoding="utf-8")
     sections = re.split(r"^-- (PART 1|PART 2|CHECK)\.", text, flags=re.MULTILINE)
     body = dict(zip(sections[1::2], sections[2::2]))[part]
+    body = body.split("\n", 1)[1]  # drop the rest of the "-- PART n. ..." comment line
     code = "\n".join(line for line in body.splitlines() if not line.lstrip().startswith("--"))
     return code.strip().rstrip(";")
 
